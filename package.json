@@ -1,0 +1,16 @@
+{
+  "name": "pdp11",
+  "version": "1.0.0",
+  "description": "PDP-11 emulator",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.html",
+  "scripts": {
+    "start": "vite",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "vite": "^7.1.3"
+  }
+}

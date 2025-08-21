@@ -148,7 +148,7 @@ rkinit()
 {
 	var req, buf, i;
 	req = new XMLHttpRequest();
-	req.open('GET', 'http://pdp11.aiju.de/rk0', false);
+	req.open('GET', '/rk0', false);
 	req.overrideMimeType('text/plain; charset=x-user-defined');
 	req.send(null);
 	if(req.status != 200) panic("could not load disk image");
